@@ -1475,7 +1475,7 @@ metafile = true
 
 [[files]]
 file = "mods/world-wide-power-grid.pw.toml"
-hash = "d8f61334e8f357a7251b14fbfd884fe5100521a8bde4f2bbe0239201cc05626f"
+hash = "032b34d914397c084e1e2a5da3c513e083bcf817f6a11bbd38e95a9e07abe5c7"
 metafile = true
 
 [[files]]

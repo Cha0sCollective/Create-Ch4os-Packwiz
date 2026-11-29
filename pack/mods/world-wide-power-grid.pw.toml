@@ -1,9 +1,9 @@
 name = "World-Wide Power Grid"
-filename = "wwpg-0.2.12.jar"
+filename = "wwpg-0.2.13.jar"
 side = "both"
 pin = true
 
 [download]
-url = "https://github.com/Cha0sCollective/World-Wide-Power-Grid/releases/download/0.2.12/wwpg-0.2.12.jar"
+url = "https://github.com/Cha0sCollective/World-Wide-Power-Grid/releases/download/0.2.13/wwpg-0.2.13.jar"
 hash-format = "sha256"
-hash = "d0f53938f68bd9e9886274d13506627d57b1fd3f74dc395fff44b8cc6e15fa63"
+hash = "33b4a756a4cd235433e9b646189c326b24b2aacb291eb7e10dd92ed98ee7121f"
