@@ -14,7 +14,7 @@ The exact settings live in `pack/`; a mod's generated configuration can contain 
 | DH transfer | No server bandwidth caps for new installations; existing servers need a manual change |
 | Map sharing | MapSyncer 1.0.4beta1 from the official GitHub release, pinned by checksum; client autosync and server incremental updates disabled by default; manual sync remains available; distant synchronized regions retained on disk and loaded by Xaero only when viewed |
 | Display | Borderless fullscreen at desktop resolution, VSync off, 120 FPS cap, render distance 12 and simulation distance 8 |
-| Shaders | Complementary Reimagined 5.8.1 preselected, shaders initially disabled; Reimagined, Unbound 5.8.1 and Bliss 2.1.2 ship tuned first-install presets |
+| Shaders | Complementary Reimagined r5.10 preselected, shaders initially disabled. Both Complementary styles have r5.10 presets and use Euphoria Patches 1.11.2. Bliss 2.1.2 has a separate preset |
 | Controls | Beta shader reload defaults to F8; weapon reload remains R; other bindings use upstream defaults. See [Player controls](CONTROLS.md) for assignments and shared keys |
 | Update notifications | Xaero Minimap and World Map notifications disabled; NeoForge version checks, Collective checks, DH auto-updates, Iris messages and Euphoria update checks/messages also disabled |
 | Resource packs | Create Ultra 2.1, Improved Create 32x 0.06, Upscaled Supplementaries 32x 1.2 and Patrix 32x release 72 enabled by default in that priority order; exact client-only Modrinth artifacts managed by Packwiz |
@@ -40,6 +40,13 @@ a GTX 1080 8 GB and 1920x1080 display. Use Java 21 with a recommended 12 GiB max
 heap (Prism supplies 1024 MiB minimum, 12288 MiB maximum and Generational ZGC).
 The roughly 60+ FPS gameplay goal is a target, not a measured performance guarantee.
 
+Beta downloads [Reimagined r5.10](https://modrinth.com/shader/complementary-reimagined/version/RKfUB9VC),
+[Unbound r5.10](https://modrinth.com/shader/complementary-unbound/version/QJiYQisE)
+and [Euphoria Patches 1.11.2](https://modrinth.com/mod/euphoria-patches/version/fqKNZqvM).
+After updating an existing instance, select an r5.10 entry in Iris if it still
+points to an older shader. The r5.8.1 preset files stay indexed so Packwiz keeps
+player edits. The r5.10 ZIPs have their own preset files.
+
 Both Complementary presets use labPBR, moderate POM and a high-quality baseline,
 with Advanced Color Tracing, world-space reflections and motion blur off. Bliss
 uses labPBR-compatible materials and moderate POM, with LPV, the expensive DH
@@ -50,7 +57,7 @@ value even though its source's explicit distance list starts at 128.
 
 Use a fresh isolated Beta instance to evaluate all defaults together. The
 preserved first-start defaults include Minecraft options, Iris settings, DH settings, borderless-window
-settings, MapSyncer's client settings and the three shader preset sidecars. Existing copies retain player
+settings, MapSyncer's client settings and the shader preset sidecars. Existing copies retain player
 settings; missing files receive the new defaults. Minecraft serializes the lowest
 priority first: vanilla and generated mod packs are followed by Patrix, Upscaled
 Supplementaries, Improved Create and Create Ultra. The resource-pack screen displays
@@ -182,6 +189,17 @@ are installed by the pack.
 adds four battery tiers on clients and servers, with upstream recipes and capacities.
 Upstream reports intermittent registry-timing startup crashes. Battery charging,
 multiblock save/reload, WWPG integration, tooltips and Ponders need player testing.
+
+## Loconautics and Power Dock
+
+[Create: Loconautics 0.1.4BETA](https://www.curseforge.com/minecraft/mc-mods/createloconautics/files/9821427)
+uses Sable physics for Create trains.
+[Power Dock 0.4.3](https://github.com/Cha0sCollective/Power-Dock/releases/tag/v0.4.3)
+connects Power Grid circuits across docked builds and adds overhead power for
+Loconautics trains. Both install on clients and servers with upstream defaults.
+Loconautics' rail grids use its optional Locomotive Ready world preset.
+Test existing train saves, schedules, docking and power restoration in a copy
+of the world before promotion.
 
 ## Beta loader and admin configuration
 

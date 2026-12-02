@@ -101,7 +101,7 @@ hash = "5caae84ed0e5818eccc886568a8d62f271b213ccac259d15556d90b9cbc2523a"
 
 [[files]]
 file = "config/iris.properties"
-hash = "a4fd97bad1f90f21cce7850e160c477ec0c6df9adccd5eb60b6ade0fa465e665"
+hash = "de8e92e3e8d7303e621756fde19de2493213fa21166df9a406132cb3f302d209"
 preserve = true
 
 [[files]]
@@ -945,7 +945,7 @@ metafile = true
 
 [[files]]
 file = "mods/euphoria-patches.pw.toml"
-hash = "8caef1677853823cca1f0c193192bd1ceb51807bbdabaa46c309b8fbeada5bae"
+hash = "cb03b9c9bee427a25407c8539febb6370d6b03da4e382219dfe4bf05bb2b7475"
 metafile = true
 
 [[files]]
@@ -1154,6 +1154,11 @@ hash = "6bff3d5496561e39bf608720a609251ee74dae7506536cc06a43169023f0b691"
 metafile = true
 
 [[files]]
+file = "mods/loconautics.pw.toml"
+hash = "21e15c521e1897134836c13fd7067a377eb073c4dd954af0efe5cb37bed88253"
+metafile = true
+
+[[files]]
 file = "mods/loot-integrations.pw.toml"
 hash = "3de9e64e8c5444f7d8aaa0cc817c539b5d3c8d8593111f4406d9a7b027637690"
 metafile = true
@@ -1266,6 +1271,11 @@ metafile = true
 [[files]]
 file = "mods/polymorph.pw.toml"
 hash = "40cd30ce89379a6102bcf929f51f8b503e8aa0d0379dd10cb60ba9ac9d9ebf68"
+metafile = true
+
+[[files]]
+file = "mods/power-dock.pw.toml"
+hash = "f431f138c80f75cdc1ce73fd7ad1919c6307b43316c83648c027a13452ec9f7b"
 metafile = true
 
 [[files]]
@@ -1539,8 +1549,18 @@ hash = "a506f6f1a92e8d83343e132714e640dcee4f1112d2b9f7e5c2a6b4abab663cf5"
 preserve = true
 
 [[files]]
+file = "shaderpacks/ComplementaryReimagined_r5.10.zip.txt"
+hash = "8f8729a6d68f6bef9d0f2aa99d3c3ca578236461cca4af573a31dbac0e28136f"
+preserve = true
+
+[[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.8.1.zip.txt"
 hash = "8f8729a6d68f6bef9d0f2aa99d3c3ca578236461cca4af573a31dbac0e28136f"
+preserve = true
+
+[[files]]
+file = "shaderpacks/ComplementaryUnbound_r5.10.zip.txt"
+hash = "0e78419725d0b8e07a8e716083ab5086ee5dd2269c6edeeaeb499568d3a41011"
 preserve = true
 
 [[files]]
@@ -1554,13 +1574,13 @@ hash = "fc262c1cc52427f57dcfb195c5804e232d56be8a49d4e8f154df6164c6643620"
 metafile = true
 
 [[files]]
-file = "shaderpacks/complementaryreimagined_r5.8.1.zip.pw.toml"
-hash = "85f215698330b841242b1f1831cef6aaf21fa1723e6c0ef80125085c83b03a8f"
+file = "shaderpacks/complementaryreimagined_r5.10.zip.pw.toml"
+hash = "7853f8e578688c3af4028792cf439caa4678f85875d486aff835fe368094e67c"
 metafile = true
 
 [[files]]
-file = "shaderpacks/complementaryunbound_r5.8.1.zip.pw.toml"
-hash = "4640bb9f40bea2902a69c5f57ae4b08386b967e5d2e896e595ad81199f9237ae"
+file = "shaderpacks/complementaryunbound_r5.10.zip.pw.toml"
+hash = "21088bdb3c183b4e51f9e861534fc9b7a2943efd4b2c19a5fa832f26f8bcd6e6"
 metafile = true
 
 [[files]]

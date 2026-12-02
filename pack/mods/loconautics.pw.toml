@@ -1,0 +1,13 @@
+name = "loconautics-0.1.4BETA.jar"
+filename = "loconautics-0.1.4BETA.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://edge.forgecdn.net/files/9821/427/loconautics-0.1.4BETA.jar"
+hash-format = "sha256"
+hash = "f0e9733e1fa5c95c2386ae9feadab75fc1765caf96d126f8db32f0a2c44f8e9e"
+
+[update.curseforge]
+file-id = 9821427
+project-id = 1793084
