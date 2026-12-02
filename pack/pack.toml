@@ -1,12 +1,12 @@
 name = "Create: Ch4oS — New World"
 author = "Cha0sCollective"
-version = "0.4.5"
+version = "0.4.6"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "d026bb91ee5be84c198e555154a3828000e19d423f1e95519166ad68d500c2b1"
+hash = "a6f20ba7f36b6f19e3478759c3a6f3b32a3470089f2f9b649ecadcc14d6b1278"
 
 [versions]
 minecraft = "1.21.1"
