@@ -1,9 +1,9 @@
-name = "power-dock-0.4.3.jar"
-filename = "power-dock-0.4.3.jar"
+name = "power-dock-0.4.6.jar"
+filename = "power-dock-0.4.6.jar"
 side = "both"
 pin = true
 
 [download]
-url = "https://github.com/Cha0sCollective/Power-Dock/releases/download/v0.4.3/power-dock-0.4.3.jar"
+url = "https://github.com/Cha0sCollective/Power-Dock/releases/download/v0.4.6/power-dock-0.4.6.jar"
 hash-format = "sha256"
-hash = "fe32911c6ee5222a0a14363d269c6eb2fb6ee472720678fb604b4aea5b151c9e"
+hash = "0fe6fb657948dae4841a87ca26a6020f1d16fbb7241f9618f47a102e0fb1d89c"

@@ -149,17 +149,16 @@ Dedicated-server lifecycle checks do not establish those behaviors.
 
 ## Electricity
 
-Beta includes [World-Wide Power Grid 0.2.13](https://github.com/Cha0sCollective/World-Wide-Power-Grid/releases/tag/0.2.13)
+Beta includes [World-Wide Power Grid 0.2.15](https://github.com/Cha0sCollective/World-Wide-Power-Grid/releases/tag/0.2.15)
 on clients and servers, with CEE 1.21.1-1.1.4 and Power Grid 0.6.2. The pack keeps
 NeoForge 21.1.262, Create 6.0.10 and Architectury 13.0.11. WWPG's embedded dependency
 ranges accept these versions. Upstream recommends NeoForge 21.1.266 and
 Architectury 13.0.12; the retained combination still needs player compatibility testing.
 
-WWPG 0.2.13 rolls back incomplete electrical callbacks and clears stale results
-after native allocation failures. Readings remain unavailable until valid results
-return. Terminal caches now belong to each world, separating client data from
-integrated-server shutdown. Earlier electrical safety fixes remain; error recovery,
-world shutdown and full-pack circuits still need player testing.
+WWPG 0.2.15 keeps supported CEE devices electrically connected when their
+chunks unload. It preserves panel circuit, breaker and synchroscope behavior,
+restores displays after reload, and keeps momentary switches on the stock
+release schedule. Check cross-chunk circuits in a copy of an existing world.
 CEE 1.1.4 fixes breaking motors, incorrect variac overheating and freezes when
 removing wired blocks on Sable sublevels. Upstream recipes and pack settings are retained.
 
@@ -171,7 +170,7 @@ stop the server or game, edit those settings in the generated
 if the installation uses world-local server configs), and restart. CEE's `microTicks` does
 not control the simulation schedule with WWPG installed.
 
-WWPG 0.2.13 loads its verified guarded native v7 engine from a checksum-named
+WWPG 0.2.15 loads its verified guarded native v7 engine from a checksum-named
 folder within `.pg-native`, preserving administrator-installed files. Its tested
 native platforms are Windows x86-64 with AVX2 and Linux x86-64 with AVX2 on
 Ubuntu 24.04; other Linux distributions remain unverified upstream. Failure to
@@ -194,9 +193,11 @@ multiblock save/reload, WWPG integration, tooltips and Ponders need player testi
 
 [Create: Loconautics 0.1.4BETA](https://www.curseforge.com/minecraft/mc-mods/createloconautics/files/9821427)
 uses Sable physics for Create trains.
-[Power Dock 0.4.3](https://github.com/Cha0sCollective/Power-Dock/releases/tag/v0.4.3)
+[Power Dock 0.4.6](https://github.com/Cha0sCollective/Power-Dock/releases/tag/v0.4.6)
 connects Power Grid circuits across docked builds and adds overhead power for
-Loconautics trains. Both install on clients and servers with upstream defaults.
+Loconautics trains. Version 0.4.6 adds Twin Trolley Poles for two-wire lines,
+revises the pantograph for single- and double-wire operation, and aligns hanger
+collision with height adjustments. Both mods install on clients and servers.
 Loconautics' rail grids use its optional Locomotive Ready world preset.
 Test existing train saves, schedules, docking and power restoration in a copy
 of the world before promotion.
@@ -231,7 +232,7 @@ and the approved unofficial Steam n Rails NeoForge 0.3.0-beta.2 port. All four
 are installed on clients and servers with upstream recipes and settings. Existing
 Create, Power Grid, Sable and Flywheel versions satisfy their declared requirements.
 
-WWPG 0.2.13 retains the native solver and 16 substeps. Its stationary CEE/PG
+WWPG 0.2.15 retains the native solver and 16 substeps. Its stationary CEE/PG
 support does not establish compatibility for every component or wire added by these
 mods. Railways Navigator integration, coaster assembly and physics, custom wire
 behavior, electrical components and client rendering require focused player tests.

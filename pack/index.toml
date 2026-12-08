@@ -1275,7 +1275,7 @@ metafile = true
 
 [[files]]
 file = "mods/power-dock.pw.toml"
-hash = "f431f138c80f75cdc1ce73fd7ad1919c6307b43316c83648c027a13452ec9f7b"
+hash = "6abc78bca741cec29231791a4fcf64fa1004aa033940372ce7bbc7cd202c673e"
 metafile = true
 
 [[files]]
@@ -1485,7 +1485,7 @@ metafile = true
 
 [[files]]
 file = "mods/world-wide-power-grid.pw.toml"
-hash = "032b34d914397c084e1e2a5da3c513e083bcf817f6a11bbd38e95a9e07abe5c7"
+hash = "4ffc34feb289afff83430b6c7a4513c91ec3f5c207e123f5612e1c8cd3b09fe7"
 metafile = true
 
 [[files]]
